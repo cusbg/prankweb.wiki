@@ -3,4 +3,5 @@
   * [Setup and memory/CPU limits](./Setup)
   * [Model Training and Evaluation](./Model-Training-and-Evaluation)
   * [Conservation Feature](./Use-of-Conservation)
+  * [Custom Feature](./Use-of-a-Custom-Feature)
 * [P2Rank online](./P2Rank-Online-Home)
