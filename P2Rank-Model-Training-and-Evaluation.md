@@ -3,7 +3,7 @@ What are you going to learn here:
 * How to train a new p2rank model
 
 # Prerequisities
-You should have [p2rank] installed and have relevant [datasets] downloaded (described in the [setup guide](./Setup)).
+You should have [p2rank] installed and have relevant [datasets] downloaded (described in the [setup guide](./P2Rank-Setup)).
 All commands must be run from the directory created in the setup guide.
 
 # Evaluation of Existing Model
