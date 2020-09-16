@@ -2,9 +2,9 @@ What are you going to learn here:
 * How to employ a custom feature in p2rank without changing p2rank source code
 
 # Prerequisities
-You should have [p2rank] installed and relevant [datasets] downloaded (described in the [setup guide](./Setup)).
+You should have [p2rank] installed and relevant [datasets] downloaded (described in the [setup guide](./P2Rank-Setup)).
 All commands must be run from the directory created in the setup guide.
-You should also know [how to train and evaluate a model without conservation](./Model-Training-and-Evaluation/_edit).
+You should also know [how to train and evaluate a model without conservation](./P2Rank-Model-Training-and-Evaluation).
 You also need to be able to compute your feature on a per level-residue basis, i.e. to have a value for every residue of the molecule.
 
 # Introduction
