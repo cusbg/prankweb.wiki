@@ -3,9 +3,9 @@ What are you going to learn here:
 * train and evaluate a new p2rank model with conservation
 
 # Prerequisities
-You should have [p2rank] installed and have relevant [datasets] downloaded (described in the [setup guide](./Setup)).
+You should have [p2rank] installed and have relevant [datasets] downloaded (described in the [setup guide](./P2Rank-Setup)).
 All commands must be run from the directory created in the setup guide.
-You should also know [how to train and evaluate a model without conservation](./Model-Training-and-Evaluation/_edit).
+You should also know [how to train and evaluate a model without conservation](./P2Rank-Model-Training-and-Evaluation/_edit).
 
 # Conservation files
 p2rank can use conservation information from files produced by, for example, the [sequence conservation pipeline](https://github.com/skodapetr/sequence-conservation).
