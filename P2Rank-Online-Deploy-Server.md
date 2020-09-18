@@ -23,7 +23,7 @@ Multiple instances can be used for example to have developed and production vers
 | Path | Content|
 | ---------------------------------------- | ---------------------------- |
 | /data/conservation/blast-database        | *Blast database*. |
-| /data/conservation/hssp/                 | Conservations computed from HSSP. Retrieved from the original server. |
+| /data/conservation/hssp/                 | Conservations computed from *HSSP* as retrieved from the original server. |
 
 
 
