@@ -12,7 +12,7 @@ In order to utilize conservation you need to have local copy of
 HSSP and Blast files. Following steps assumes you have all files ready in
 ```/data/conservation/blast-database``` (
 [swissprot](http://skoda.projekty.ms.mff.cuni.cz/www/conservation/2019-09-18-swissprot.tar.gz), 
-[trembl](http://skoda.projekty.ms.mff.cuni.cz/www/conservation/trembl), 
+[trembl](http://skoda.projekty.ms.mff.cuni.cz/www/conservation/2019-09-18-trembl.tar.gz), 
 [uniref90](http://skoda.projekty.ms.mff.cuni.cz/www/conservation/2019-09-18-uniref90.tar.gz) ) and 
 ```/data/conservation/hssp``` (preprocessed [hssp](http://skoda.projekty.ms.mff.cuni.cz/www/conservation/2020-07-17-hssp-output.tar.gz)) 
 respectively.
