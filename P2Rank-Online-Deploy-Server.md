@@ -1,6 +1,6 @@
 This page describes how is p2rank online deployed on our servers. 
 
-## Design decision
+## Design decisions
 These sections comment on the main decision that we made regarding the deployment.
 
 ### Use Docker
@@ -18,6 +18,15 @@ We are not aware of any issues with running two [NginX] instances in a row.
 On the other hand, this approach helps us to fully use p2rank online [Docker] images.
 Also, it makes it possible to run multiple p2rank online instances. 
 Multiple instances can be used for example to have developed and production version running.
+
+## Used paths
+| Path | Content|
+| ---------------------------------------- | ---------------------------- |
+| /data/conservation/blast-database        | *Blast database*. |
+| /data/conservation/hssp/                 | Conservations computed from HSSP. Retrieved from the original server. |
+
+
+
 
 [NginX]: <http://nginx.org/>
 [Docker]: <https://www.docker.com/>
