@@ -1,5 +1,3 @@
-## Using Docker
-
 Navigate to a directory where p2rank-web should be and clone the repository 
 using following command.
 ```
