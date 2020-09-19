@@ -21,12 +21,21 @@ Multiple instances can be used for example to have developed and production vers
 
 ## Used paths
 | Path | Content|
-| ---------------------------------------- | ---------------------------- |
-| /data/conservation/blast-database        | *Blast database*. |
-| /data/conservation/hssp/                 | Conservations computed from *HSSP* as retrieved from the original server. |
+| ----------------------------------- | ---------------------------- |
+| /data/conservation/blast-database   | *Blast database*. |
+| /data/conservation/hssp/            | Conservations computed from *HSSP* as retrieved from the original server. |
+| /data/p2rank-online                 | Predictions. |
 
+## Prerequisities
+* [Install Docker](https://docs.docker.com/get-docker/)
+* [Install Docker Compose](https://docs.docker.com/compose/install/)
+* User *p2rank* with uid 1002, or other. In that case update *docker-compose-production.yml*
 
-
+## Install
+* Prepare conservation data directory, must be readable by *p2rank* user.
+* Create data directory, with read-write privilage for *p2rank* user.
+* As p2rank user clone this directory into ```/opt/p2rank-online``` with ```git clone https://github.com/siret/p2rank-web.git .```
+* Run docker compose ```docker-compose -d -f docker-compose.yml -f docker-compose-production.yml up```
 
 [NginX]: <http://nginx.org/>
 [Docker]: <https://www.docker.com/>
