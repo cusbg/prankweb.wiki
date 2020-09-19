@@ -1,7 +1,25 @@
 This page describes how is p2rank online deployed on our servers. 
 
+## Install
+* Run all steps as in [Docker deployment](./P2Rank-Online-Deploy-Docker).
+* [Install NginX](http://nginx.org/en/linux_packages.html#Ubuntu) on the host machine. 
+* Configure NginX to proxy to the Docker.
+```
+location / {
+    proxy_pass http://127.0.0.1:8080$uri$is_args$args;
+    proxy_set_header   Host             $host;
+    proxy_set_header   X-Real-IP        $remote_addr;
+    proxy_set_header   X-Forwarded-For  $proxy_add_x_forwarded_for;
+    proxy_pass_request_headers      on;
+    proxy_connect_timeout       600s;
+    proxy_send_timeout          600s;
+    proxy_read_timeout          600s;
+    send_timeout                600s;
+}
+```
+
 ## Design decisions
-These sections comment on the main decision that we made regarding the deployment.
+This sections comment on the main decision that we made regarding the deployment.
 
 ### Use Docker
 Although it would be possible to install p2rank online and all its dependencies locally, we decide to employ Docker. 
@@ -18,24 +36,6 @@ We are not aware of any issues with running two [NginX] instances in a row.
 On the other hand, this approach helps us to fully use p2rank online [Docker] images.
 Also, it makes it possible to run multiple p2rank online instances. 
 Multiple instances can be used for example to have developed and production version running.
-
-## Used paths
-| Path | Content|
-| ----------------------------------- | ---------------------------- |
-| /data/conservation/blast-database   | *Blast database*. |
-| /data/conservation/hssp/            | Conservations computed from *HSSP* as retrieved from the original server. |
-| /data/p2rank-online                 | Predictions. |
-
-## Prerequisities
-* [Install Docker](https://docs.docker.com/get-docker/)
-* [Install Docker Compose](https://docs.docker.com/compose/install/)
-* User *p2rank* with uid 1002, or other. In that case update *docker-compose-production.yml*
-
-## Install
-* Prepare conservation data directory, must be readable by *p2rank* user.
-* Create data directory, with read-write privilage for *p2rank* user.
-* As p2rank user clone this directory into ```/opt/p2rank-online``` with ```git clone https://github.com/siret/p2rank-web.git .```
-* Run docker compose ```docker-compose -d -f docker-compose.yml -f docker-compose-production.yml up```
 
 [NginX]: <http://nginx.org/>
 [Docker]: <https://www.docker.com/>
