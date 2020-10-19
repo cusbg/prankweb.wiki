@@ -4,6 +4,7 @@
   * [Model Training and Evaluation](./P2Rank-Model-Training-and-Evaluation)
   * [Conservation Feature](./P2Rank-Conservation)
   * [Custom Feature](./P2Rank-Custom-Feature)
+  * [Deploy with Docker](./P2Rank-Deploy-Docker)
 * [PrankWeb](./PrankWeb-Home)
   * [User guide](./PrankWeb-User-guide)
   * [Architecture](./PrankWeb-Architecture)
