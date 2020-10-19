@@ -23,7 +23,7 @@ If you use P2Rank online service, please cite:
 * Radoslav Krivák and David Hoksza. [P2Rank: machine learning based tool for rapid and accurate prediction of ligand binding sites from protein structure](https://doi.org/10.1186/s13321-018-0285-8). Journal of Cheminformatics. Aug 2018
 
 ## Authors
-List of authors who colaborated on the initial versions of PrankWeb.
+List of authors who have colaborated on the initial versions of PrankWeb.
 
 ### Lukas Jendele
 Faculty of Mathematics and Physics, Charles University
