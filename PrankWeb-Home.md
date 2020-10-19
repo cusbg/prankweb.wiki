@@ -10,7 +10,6 @@ We hope that it will provide a quick and convenient way for scientists to analyz
 ## How do I ... ?
 * [Use PrankWeb](./PrankWeb-User-guide)
 * [Cite PrankWeb](./PrankWeb-Home#how-to-cite)
-* [Run PrankWeb on my computer with Docker](./PrankWeb-Deploy-Docker)
 * [Run P2Rank on my computer with Docker](./P2Rank-Deploy-Docker)
 
 ## Underlying method
