@@ -5,6 +5,7 @@
   * [Conservation Feature](./P2Rank-Conservation)
   * [Custom Feature](./P2Rank-Custom-Feature)
 * [PrankWeb](./PrankWeb-Home)
+  * [User guide](./PrankWeb-User-guide)
   * [Architecture](./PrankWeb-Architecture)
   * [HTTP API](./PrankWeb-HTTP-API)
   * [Deploy with Docker](./PrankWeb-Deploy-Docker)
