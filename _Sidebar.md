@@ -6,7 +6,7 @@
   * [Custom Feature](./P2Rank-Custom-Feature)
 * [P2Rank online](./P2Rank-Online-Home)
   * [Architecture](./P2Rank-Online-Architecture)
-  * [HTPP API](./P2Rank-Online-HTTP-API)
+  * [HTTP API](./P2Rank-Online-HTTP-API)
   * [Deploy with Docker](./P2Rank-Online-Deploy-Docker)
   * [Deploy to Production](./P2Rank-Online-Deploy-Server)
   * [Import p2rank predictions](./P2Rank-Online-Import)
